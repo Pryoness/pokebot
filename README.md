@@ -2,9 +2,9 @@
 
 A game dashboard for organizing time-limited encounters and tracking progress.
 
-## Edition 1
+## Edition 2
 
-Play sessions · Encounter queue · Activity totals · Game dashboard · Earlier designs · Desktop dashboard
+Play sessions
 
 ## Features
 
