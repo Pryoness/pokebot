@@ -1,5 +1,11 @@
 # Editions
 
+## PokeBot · Edition 15
+
+Updated features
+
+- **Desktop dashboard** — Adds desktop menus for saving a copy of progress and switching to the device viewer.
+
 ## PokeBot · Edition 14
 
 Updated features
