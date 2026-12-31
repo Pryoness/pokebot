@@ -1,5 +1,11 @@
 # Editions
 
+## PokeBot · Edition 10
+
+Updated features
+
+- **Activity totals** — Keeps a running record of activity and shows how recently the queue changed.
+
 ## PokeBot · Edition 9
 
 Updated features
