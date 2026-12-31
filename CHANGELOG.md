@@ -1,5 +1,11 @@
 # Editions
 
+## PokeBot · Edition 13
+
+Updated features
+
+- **Play sessions** — Connects the game controls with the activity shown on the dashboard.
+
 ## PokeBot · Edition 12
 
 Updated features

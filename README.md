@@ -2,9 +2,9 @@
 
 A game dashboard for organizing time-limited encounters and tracking progress.
 
-## Edition 12
+## Edition 13
 
-Activity totals
+Play sessions
 
 ## Features
 
