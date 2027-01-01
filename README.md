@@ -2,9 +2,9 @@
 
 A game dashboard for organizing time-limited encounters and tracking progress.
 
-## Edition 16
+## Edition 17
 
-Game dashboard
+Desktop dashboard
 
 ## Features
 
