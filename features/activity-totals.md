@@ -2,4 +2,4 @@
 
 Keeps a running record of activity and shows how recently the queue changed.
 
-Last updated in edition 14.
+Last updated in edition 18.
