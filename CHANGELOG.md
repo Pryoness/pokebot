@@ -1,5 +1,11 @@
 # Editions
 
+## PokeBot · Edition 22
+
+Updated features
+
+- **Game dashboard** — Puts upcoming encounters, remaining wait times and preferences side by side.
+
 ## PokeBot · Edition 21
 
 Updated features
