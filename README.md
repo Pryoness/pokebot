@@ -2,9 +2,9 @@
 
 A game dashboard for organizing time-limited encounters and tracking progress.
 
-## Edition 28
+## Edition 29
 
-Encounter queue
+Play sessions
 
 ## Features
 

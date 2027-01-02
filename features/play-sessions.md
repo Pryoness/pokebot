@@ -2,4 +2,4 @@
 
 Connects the game controls with the activity shown on the dashboard.
 
-Last updated in edition 27.
+Last updated in edition 29.
