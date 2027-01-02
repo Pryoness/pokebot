@@ -1,5 +1,11 @@
 # Editions
 
+## PokeBot · Edition 28
+
+Updated features
+
+- **Encounter queue** — Sorts eligible encounters by priority and tracks how long each remains available.
+
 ## PokeBot · Edition 27
 
 Updated features
