@@ -2,7 +2,7 @@
 
 A game dashboard for organizing time-limited encounters and tracking progress.
 
-## Edition 26
+## Edition 27
 
 Play sessions
 
